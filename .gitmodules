@@ -1,0 +1,9 @@
+[submodule "microservices/algasensors-device-management"]
+	path = microservices/algasensors-device-management
+	url = https://github.com/thallyta-castro-cv/algasensors-device-management.git
+[submodule "microservices/algasensors-temperature-monitoring"]
+	path = microservices/algasensors-temperature-monitoring
+	url = https://github.com/thallyta-castro-cv/algasensors-temperature-monitoring.git
+[submodule "microservices/algasensors-temperature-processing"]
+	path = microservices/algasensors-temperature-processing
+	url = https://github.com/thallyta-castro-cv/algasensors-temperature-processing.git
